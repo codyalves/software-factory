@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@anthropic-ai/sdk": "1.12.0",
+    "@anthropic-ai/sdk": "1.14.0",
     "@factory/db": "workspace:*",
     "@factory/decisions": "workspace:*",
     "@factory/domain": "workspace:*",
