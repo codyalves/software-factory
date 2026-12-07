@@ -4,15 +4,15 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@factory/db": "workspace:*",
     "@factory/domain": "workspace:*",
     "@factory/github": "workspace:*",
     "kysely": "0.29.9",
-    "playwright": "1.65.1",
+    "playwright": "1.65.2",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1"
+    "@playwright/test": "1.65.2"
   }
 }
